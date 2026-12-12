@@ -21,6 +21,13 @@ const gifts = [
   { img: "images/happiness.jpg", alt: "freedom", text: "lot's of happiness." },
   { img: "images/hangout.jpg", alt: "best frds", text: "lot's of time , with your school frds ." },
   { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
+  { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
+  { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
+  { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
+  { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
+  { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
+  { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
+  { img: "images/soft toys.jpg", alt: "a shiny toy", text: "a shiny new toy. yes, grown-ups are allowed." },
 ];
 
 
