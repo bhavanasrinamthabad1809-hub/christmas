@@ -23,7 +23,7 @@ every click picks a random one. i added a check so you never get the same gift t
 because that felt kind of boring. the gift picture drops in after the shake with a little bounce.
 
 **the countries**
-the three buttons on the home page are just links to `india.html`, `uk.html` and `us.html`.
+the three buttons on the home page are just links to india.html, uk.html and us.html
 
 
 **the background**
@@ -47,6 +47,10 @@ we can use direct url from google as a background damn i dont know that
 - more countries
 - snow falling in the background
 - a sound when you shake santa
+
+  ## demo link
+
+  https://github.com/bhavanasrinamthabad1809-hub/christmas/deployments/github-pages
 
 ## credits
 
