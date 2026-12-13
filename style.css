@@ -110,6 +110,30 @@ button:focus-visible {
   background: #8c1822;
 }
 
+.gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 1rem;
+}
+
+.gallery figure {
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid #e8c9c4;
+  padding: 0.5rem;
+}
+
+.gallery img{
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: center;
+}
+
+.gallery:hover{
+  animation: shake 600ms ease-in;
+}
 
 
 @keyframes shake {
