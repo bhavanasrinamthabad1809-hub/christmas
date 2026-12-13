@@ -13,20 +13,20 @@ css animations, picking random things with js, and building more than one page.
 
 ## how it works
 
-**the shake**
+the shake
 when you click the button, javascript adds a `shaking` class to santa, which plays a css animation for 600ms.
 then it removes the class again so you can shake him as many times as you want.
 
-**the gift**
+the gift
 there's an array of gifts in `script.js`, and each one has a picture, a description and a message.
 every click picks a random one. i added a check so you never get the same gift twice in a row,
 because that felt kind of boring. the gift picture drops in after the shake with a little bounce.
 
-**the countries**
+the countries
 the three buttons on the home page are just links to india.html, uk.html and us.html
 
 
-**the background**
+the background
 the confetti is a picture 
 
 ## key features
@@ -48,9 +48,9 @@ we can use direct url from google as a background damn i dont know that
 - snow falling in the background
 - a sound when you shake santa
 
-  ## demo link
+## demo link
 
-  https://github.com/bhavanasrinamthabad1809-hub/christmas/deployments/github-pages
+https://github.com/bhavanasrinamthabad1809-hub/christmas/deployments/github-pages
 
 ## credits
 
