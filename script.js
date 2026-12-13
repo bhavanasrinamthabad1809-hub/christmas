@@ -23,13 +23,13 @@ const gifts = [
   { img: "images/camera.jpg", alt: "photos", text: "capture your daily photos." },
   { img: "images/fullsetup.jpg", alt: "video", text: "start that youtube channel." },
   { img: "images/bangles.jpg", alt: "happy", text: "giggle wearing them." },
-  { img: "images/macbookair.jpg", alt: "laptop", text: "." },
-  { img: "images/Kerela backwaters.jpg", alt: "kerala", text: "." },
-  { img: "images/download (79).jpg", alt: "newyork", text: "." },
-  { img: "images/Y2K.jpg", alt: "Y2k", text: "." },
-  { img: "images/skate.jpg", alt: "skating", text: "." },
-  { img: "", alt: "skating", text: "." },
-  { img: "", alt: "Y2k", text: "." },
+  { img: "images/macbookair.jpg", alt: "laptop", text: "so  you can make endless creative projects." },
+  { img: "images/Kerela backwaters.jpg", alt: "kerala", text: "a vacation one of most beautifull place in india." },
+  { img: "images/newyork.jpg", alt: "newyork", text: "trip to a city that never sleeps ." },
+  { img: "images/Y2K.jpg", alt: "Y2k", text: "cool old tech device ." },
+  { img: "images/skate.jpg", alt: "skating", text: "cool hobbie ." },
+  { img: "images/projects.jpg", alt: "projects", text: "awesome projects." },
+  { img: "images/hardware parts .jpg", alt: "Y2k", text: "make awesome hardware projects." },
 ];
 
 
@@ -65,3 +65,4 @@ if (!missing.length) {
     }, 400);
   });
 }
+
