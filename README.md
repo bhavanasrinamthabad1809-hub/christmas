@@ -47,3 +47,16 @@ I found out that you can directly use an image URL from Google as a background i
 Made by Bhavanasri. The photos are from Pinterest and belong to their respective owners.
 
 Happy holidays! 🎄
+
+
+
+<img width="1808" height="877" alt="image" src="https://github.com/user-attachments/assets/f82d5afd-0f6c-45c8-937a-128f244d6c06" />
+
+
+
+
+
+
+
+<img width="1414" height="2000" alt="india" src="https://github.com/user-attachments/assets/5e5c52e5-e499-450d-b047-4494a42365d9" />
+
