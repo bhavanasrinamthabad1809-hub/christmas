@@ -14,11 +14,11 @@ css animations, picking random things with js, and building more than one page.
 ## how it works
 
 the shake
-when you click the button, javascript adds a `shaking` class to santa, which plays a css animation for 600ms.
+when you click the button, javascript adds a shaking class to santa, which plays a css animation for 600ms.
 then it removes the class again so you can shake him as many times as you want.
 
 the gift
-there's an array of gifts in `script.js`, and each one has a picture, a description and a message.
+there's an array of gifts in script.js and each one has a picture, a description and a message.
 every click picks a random one. i added a check so you never get the same gift twice in a row,
 because that felt kind of boring. the gift picture drops in after the shake with a little bounce.
 
