@@ -41,12 +41,7 @@ the confetti is a picture
 
 we can use direct url from google as a background damn i dont know that 
 
-## things i want to add later
 
-- more gifts
-- more countries
-- snow falling in the background
-- a sound when you shake santa
 
 ## demo link
 
