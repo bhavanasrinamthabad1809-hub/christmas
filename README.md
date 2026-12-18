@@ -48,6 +48,9 @@ Made by Bhavanasri. The photos are from Pinterest and belong to their respective
 
 Happy holidays! 🎄
 
+## demo link 
+
+in the about section
 
 
 <img width="1808" height="877" alt="image" src="https://github.com/user-attachments/assets/f82d5afd-0f6c-45c8-937a-128f244d6c06" />
